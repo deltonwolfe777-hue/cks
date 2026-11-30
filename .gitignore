@@ -22,3 +22,6 @@ package-lock.json
 # 冻结/试验副本
 index.html.map-wip
 index.html.pre-map
+
+# 立绘重制备份（batch24 画风统一前旧版）
+art_backup_batch24/
